@@ -29,7 +29,7 @@
           "client": "Hafslund",
           "role": "Plattformutvikler",
           "period": "2026 - nå",
-          "highlights": ["Suveren sky", "AI-infrastruktur"]
+          "highlights": ["Skysuverenitet", "AI-infrastruktur"]
         },
         {
           "client": "Elvia",
@@ -103,7 +103,7 @@
   ],
   "talks": [
     {
-      "name": "Kubernetes hvor som helst: hvordan vi flytter hele plattformen vekk fra Azure",
+      "name": "Kubernetes hvor som helst: Hvordan vi flytter hele plattformen vekk fra Azure",
       "event": "Computas-dag",
       "year": 2026
     },
