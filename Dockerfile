@@ -10,7 +10,7 @@ COPY src/ ./src/
 RUN npm run build
 
 
-FROM nginx/nginx-unprivileged:1.31.10-alpine-otel@sha256:7f925acac681056e49d811c2beca669762f6f646b802d00742da7f85f4e2d267
+FROM nginx/nginx-unprivileged:1.31.10-alpine-otel@sha256:7829eb2b76b52b092ed7ca8c29f8b4d3b7d3ac9648bbe9cf7d57620e72091a03
 
 USER root
 
