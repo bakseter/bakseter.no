@@ -9,9 +9,9 @@
   {
     "name": "We Have Platform At Home ☁️🚀",
     "url": "https://github.com/bakseter/whpah",
-    "year": "2024",
-    "stack": "Hetzner Cloud, Terraform, Argo CD",
-    "description": "A dirt cheap Kubernetes developer platform using public cloud"
+    "year": "2026",
+    "stack": "Hetzner Cloud, Talos Linux, OpenTofu, Cilium, Envoy Gateway, Argo CD",
+    "description": "A small, cost-conscious Kubernetes platform using public cloud"
   },
   {
     "name": "trivy-operator-metrics-exporter 🔐⬆️",
